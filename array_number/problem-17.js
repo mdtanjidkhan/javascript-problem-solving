@@ -4,11 +4,6 @@ function findDuplicates(numbers){
     const duplicates = [];
     const seen = [];
     for (const num of numbers){
-        // if (seen.includes(num) && !duplicates.includes(num)){
-        //     duplicates.push(num)
-        // }else{
-        //     seen.push(num)
-        // }
         if (!seen.includes(num)) {
     seen.push(num);
 } else if (!duplicates.includes(num)) {

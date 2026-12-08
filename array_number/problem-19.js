@@ -8,6 +8,7 @@ function findMostFrequent(arr){
      for (const item of arr){
         frequency[item] = (frequency[item] || 0) + 1;
      }
+     console.log(frequency)
      let maxCount = 0;
      let mostFrequentNum = null;
      for (const item of Object.keys(frequency) ){
